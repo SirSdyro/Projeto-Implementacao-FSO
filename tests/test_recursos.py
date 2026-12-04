@@ -3,7 +3,7 @@
 import unittest
 from dataclasses import dataclass
 
-from recursos import GerenciadorRecursos
+from src.recursos import GerenciadorRecursos
 
 
 @dataclass
