@@ -41,7 +41,7 @@ class GerenciadorRecursos:
         )
 
     def pode_alocar(self, processo) -> bool:
-        '""Diz se todo o pedido está livre agora.""'
+        """Diz se todo o pedido esta livre agora."""
         with self._trava:
             if processo.pid in self._alocados or not self.pedido_valido(processo):
                 return False
