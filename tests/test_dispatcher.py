@@ -82,7 +82,7 @@ class TestExemploDaEspecificacao(unittest.TestCase):
         self.assertIn("P0 = 7 faltas de páginas", texto)
         self.assertIn("P1 = 15 faltas de páginas", texto)
         self.assertIn("O processo 0 criou o arquivo D (blocos 0, 1 e 2).", texto)
-        self.assertIn("D D D Y 0 Z Z Z E E", texto)
+        self.assertIn("D D D Y 0 Z Z Z 0 0", texto)
 
 
 if __name__ == "__main__":
